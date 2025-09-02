@@ -87,12 +87,12 @@ The project includes a ".env" file for security puposes of the database. So, mak
 
 ## EXAMPLES:
 
-# Creating a device
+#Creating a device
 
 POST /api/devices/
 {"name": "test"}
 
-# Response
+#Response
 
 {
 "id": 1,
@@ -101,7 +101,7 @@ POST /api/devices/
 "last_seen": "2025-01-15T10:30:00Z"
 }
 
-# Update a device's state & info
+#Update a device's state & info
 
 PATCH /api/devices/1/
 {
@@ -109,7 +109,7 @@ PATCH /api/devices/1/
 "is_online": false
 }
 
-# Response showing device is now offline
+#Response showing device is now offline
 
 {
 "id": 1,
@@ -118,12 +118,12 @@ PATCH /api/devices/1/
 "last_seen": "2025-01-16T12:10:30Z"
 }
 
-# Create a server
+#Create a server
 
 POST /api/servers/
 {"name": "goodServer"}
 
-# Response:
+#Response:
 
 {
 "id": 1,
@@ -134,12 +134,12 @@ POST /api/servers/
 "device_id": null
 }
 
-# Starting the server
+#Starting the server
 
 PATCH /api/servers/1/
 {"status": "starting"}
 
-# Response shows automatic device assignment and server status is set to running;
+#Response shows automatic device assignment and server status is set to running;
 
 {
 "id": 1,
