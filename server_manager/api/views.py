@@ -51,6 +51,7 @@ def server_detail(request, pk):
             data.pop('status', None)
             if new_status == "starting":
                 device = Device.objects.filter(is_online=True).first()
+                #returns the first online device ; 
                 if device:
                     server.device = device
                     server.status = "running"

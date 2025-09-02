@@ -25,13 +25,14 @@ class Server(models.Model):
         ('error', 'Error'),
     ]
 
-    status = models.CharField(max_length=15, choices=status_choices, default='stopped')
+    status = models.CharField(max_length=10, choices=status_choices, default='stopped')
     created_at = models.DateTimeField(auto_now_add=True)
     device = models.ForeignKey(Device, null = True,blank = True, on_delete=models.SET_NULL)
     # on-delete is required to maintain the data integrity starting from django 2.0
 
     def save(self, *args, **kwargs):
         if not self.subdomain:
+            #runs the logic only if no subdomain was manually provided by the user;
             base_subdomain = slugify(self.name)
             subdomain = base_subdomain      #storing temporarily to update it later; 
             counter = 1
@@ -45,5 +46,5 @@ class Server(models.Model):
 
         super().save(*args, **kwargs)
 
-    def __str__(self):
-        return self.name
+    # def __str__(self):
+    #     return self.name

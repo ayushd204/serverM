@@ -83,6 +83,7 @@ DB_PORT = os.environ.get("POSTGRES_PORT")
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
+        #uses psycopg2 library as a database driver;
         'NAME': DB_NAME,
         'USER': DB_USER,
         'PASSWORD': DB_PASSWORD,
