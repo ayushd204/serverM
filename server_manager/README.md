@@ -14,7 +14,7 @@ Auto-subdomain generation: Unique subdomains with conflict resolution
 
 # **Architecture**
 
-## Core Models
+## **Core Models**
 
 # Device
 
