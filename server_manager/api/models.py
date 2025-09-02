@@ -1,6 +1,6 @@
 from django.db import models
 from django.utils.text import slugify
-from django.utils import timezone
+from django.core.validators import MinLengthValidator
 
 
 class Device(models.Model):
@@ -15,7 +15,7 @@ class Device(models.Model):
 
 class Server(models.Model):
 
-    name = models.CharField(max_length=50,null=False,blank=False)
+    name = models.CharField(max_length=50,null=False,blank=False,validators=[MinLengthValidator(3)])
     subdomain = models.SlugField(unique=True,blank=True)
 
     status_choices = [
