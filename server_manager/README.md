@@ -14,26 +14,19 @@ Auto-subdomain generation: Unique subdomains with conflict resolution
 
 # **Architecture**
 
-#Core Models
+## Core Models
 
-## Device
+# Device
 
 - Purpose: Represents physical/virtual machines that can host servers
 - Fields: 'name', 'is_online', 'last_seen'
 - Role: Infrastructure layer for server deployment
 
-## Server
+# Server
 
 - Purpose: Represents virtual servers that can be deployed on devices
 - Fields: 'name', 'subdomain', 'status', 'device', 'created_at'
 - Role: Application layer for service management
-# Server Lifecycle
-
-"""
-stopped → starting → running → stopped
-↓ ↓
-← error ←
-"""
 
 # **Prerequisites**
 
