@@ -35,25 +35,6 @@ stopped → starting → running → stopped
 ← error ←
 """
 
-## **Project Structure**
-
-"""
-server_manager/
-├── api/ # Main application
-│ ├── models.py # Database models
-│ ├── views.py # API views
-│ ├── serializer.py # Data serializers
-│ ├── urls.py # URL routing
-│ └── migrations/ # Database migrations
-├── server_manager/ # Django project settings
-│ ├── settings.py # Configuration
-│ └── urls.py # Main URL routing
-├── compose.yaml # Docker Compose configuration
-├── Dockerfile # Backend container definition
-├── requirements.txt # Python dependencies
-└── .env # Environment variables
-"""
-
 # **Prerequisites**
 
 - Docker and Docker Compose
